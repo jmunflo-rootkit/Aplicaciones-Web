@@ -1,0 +1,78 @@
+Mensajes enviados - Miércoles 2 de diciembre de 2026 (hora de Madrid)
+=====================================================================
+
+[12:47] Hola, estoy haciendo un examen y voy a necesitar tu ayuda con algunas cosas, el examen es de html y css, además quiero que al final del todo cuando te diga la palabra "Falla27" me pases un txt con mis mensajes enviados y a la hora que se envió
+
+[12:58] Como era para dejar una caja de h1 pegada al borde de arriba de la web
+
+[13:03] tengo dentro del main varias section donde serán varias cajas y dentro de p tengo puesto class="piecaja", ese class lo pongo con # en el css?
+
+[13:05] que valores y propiedades le puedo poner a una caja?
+
+[13:06] ```html
+<main>
+    <section>
+        <h2>Caja Izquierda</h2>
+        <!--Carnaval de Cádiz-->
+        <p> class="piecaja">Historia y Tradición</p>
+    </section>
+
+```
+
+Yo lo tengo asi
+
+[13:08] vale pero me salen a la izq, para ponerlas en medio es con alineacion
+
+[13:11] para meter texto dentro de la caja?
+
+[13:12] yo quiero que ese texto por ejemplo, sea el pie de la caja
+
+[13:15] para añadir una imagen es con src
+
+[13:17] me sale muy grande la imagen
+
+[13:18] pero la imagen se queda fuera de la caja separada por una caja con el texto
+
+[13:25] Le he metido a body padding top
+
+[13:30] Dame la historia y tradicion del teatro falla en 3 frases cortas
+
+[13:32] tengo un problema y esque el texto quiero que se acorte en la caja, que no salga la linea entera y pase a la linea siguiente, siguiendo el mismo texto
+
+[13:34] como añado una tabla?
+
+[13:37] ```css
+section{
+    color: white;
+    flex: 1; /*Las 3 cajas iguales*/
+    flex-direction: column;
+    border: 3px solid white;
+    text-align: center;
+    padding: 15px;
+    box-sizing: border-box;
+    max-width: 400px; /*Máximo de tamaño*/
+}
+section img{
+    width: 350px;
+    height: auto;
+```
+
+que te parece esto?
+
+[13:38] ahora  a la izq tengo que poner los enlaces con hover
+
+[13:44] me salen a la derecha
+
+[13:45] como hago para pasar el raton por encima que salga de color
+
+[13:48] dame un pequeño resumen de las chirigotas
+
+[13:49] ahora de las comparsas
+
+[13:50] y ahora coros y cuartetos en el mismo parrafo corto
+
+[13:55] Quiero meter una tabla dentro de la caja de la derecha
+
+[14:00] da igual, no se hacer la tabla
+
+[14:06] Falla27
