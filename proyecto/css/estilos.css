@@ -1,0 +1,64 @@
+body{
+    background-color: black; /*color de fondo*/
+    padding-top:120px; /*se ajusta a la parte alta la cabecera*/
+}
+header{
+    position: fixed; /*posición fija de la cabecera*/
+    text-align: center; /*alineación del texto*/
+    background-color: purple; /*color de fondo del texto Examen*/
+    top: 0; /*se queda en la posición de arriba*/
+    left: 0; /*se queda en la posición de abajo*/
+    margin: 0; /*sin margenes exteriores*/
+    width: 100%; /*Ocupa todo el ancho de la ventana*/
+}
+h1{
+    margin: 0; /*margen del h1*/
+}
+.piecaja{
+    margin: 10px auto; /*se centra y se separa de arriba*/
+    width: 90%; /*se adapta al ancho de la caja*/
+    height: auto; /*Automatiza al texto*/
+    padding: 15px; /*Espacio interior*/
+    box-sizing: border-box; /*El padding y el borde se incluyen en el ancho*/
+    border: 2px solid white; /*Borde de la caja*/
+}
+main{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+section{
+    color: white;
+    display: flex;
+    flex: 1; /*Las 3 cajas iguales*/
+    flex-direction: column;
+    border: 3px solid white;
+    text-align: center; /*alineación del centro*/
+    padding: 15px;
+    box-sizing: border-box;
+    max-width: 400px; /*Máximo de tamaño*/
+}
+section img{
+    width: 350px; /*La imagen se adapta a la caja*/
+    height: auto;
+}
+nav{
+    width: 200px;
+    padding: 15px;
+}
+nav ul{
+    list-style: none;       /* quita los puntos de la lista */
+    padding: 0;
+    margin: 0;   
+}
+nav li{
+    margin-bottom: 10px;
+}
+nav a{
+    display: block;         /* el enlace ocupa todo el ancho */
+    color: white;
+    text-decoration: none;  /* quita el subrayado */
+    padding: 10px;
+    border: 2px solid white;
+    text-align: center;
+}
