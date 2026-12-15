@@ -1,0 +1,70 @@
+body{
+        font-family: Verdana, sans-serif;
+        font-size: 14px;
+        background-color: #fdf3d8; /*Color papel de mapa pirata*/
+}
+
+h1{
+        width: 600px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 32px;
+        font-weight: bold;
+        text-align: center; /*Alineación del texto*/
+        color: #b30000;
+        background-color: #ffffff;
+        border-top: 3px solid #b30000; /*Borde de arriba*/
+        border-bottom: 3px solid #b30000; /*Borde de abajo*/
+        margin: 20px auto; /*Arriba y abajo, auto a los lados*/
+        padding: 10px;
+}
+
+h2{
+        color: #00008b;
+        border-bottom: 2px dotted #00008b; /*Linea de puntos debajo del titulo*/
+}
+
+#formulario{
+        width: 50%;
+        margin: 20px auto 20px auto; /*Me centra la capa div*/
+        padding: 20px;
+        background-color: #ffffff;
+        border: 3px solid #8b4513;
+        border-radius: 20px; /*Redondea las esquinas del cuadro*/
+        box-shadow: 5px 5px 8px #666666;
+}
+
+.pregunta{
+        background-color: #ffe9a8;
+        border: 2px solid #e8a33d;
+        padding: 10px 15px;
+        margin-bottom: 15px; /*Separa una pregunta de otra*/
+        border-radius: 10px;
+}
+
+.numero{
+        font-weight: bold;
+        color: #b30000;
+}
+
+.caja{
+        width: 90%; /*Ancho de las cajas para escribir*/
+        padding: 5px;
+        border: 1px solid #8b4513;
+}
+
+.botones{
+        text-align: center;
+}
+
+.boton{
+        background-color: #b30000;
+        color: #ffffff;
+        font-weight: bold;
+        padding: 10px 25px;
+        margin: 0 10px;
+        border-radius: 10px;
+}
+
+.boton:hover{
+        background-color: #e8a33d; /*Cambia de color al pasar el raton*/
+}

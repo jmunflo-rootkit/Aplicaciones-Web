@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario One Piece</title>
+    <link rel="stylesheet" href="./css/estilos.css" type="text/css">
+</head>
+<body>
+    <h1>¿Cuánto sabes de One Piece?</h1>
+
+<div id="formulario">
+    <form action="#" method="post">
+
+        <h2>Datos del pirata</h2>
+        <p>
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" class="caja">
+        </p>
+
+        <h2>Preguntas</h2>
+
+        <div class="pregunta">
+            <p><span class="numero">1.</span> ¿Quién es el capitán de los Piratas del Sombrero de Paja?</p>
+            <input type="radio" id="luffy" name="capitan" value="luffy">
+            <label for="luffy">Monkey D. Luffy</label><br>
+            <input type="radio" id="zoro" name="capitan" value="zoro">
+            <label for="zoro">Roronoa Zoro</label><br>
+            <input type="radio" id="shanks" name="capitan" value="shanks">
+            <label for="shanks">Shanks</label>
+        </div>
+
+        <div class="pregunta">
+            <p><span class="numero">2.</span> ¿Qué fruta del diablo comió Luffy?</p>
+            <select id="fruta" name="fruta" class="caja">
+                <option value="">-- Elige una --</option>
+                <option value="gomu">Gomu Gomu no Mi</option>
+                <option value="mera">Mera Mera no Mi</option>
+                <option value="goro">Goro Goro no Mi</option>
+                <option value="ope">Ope Ope no Mi</option>
+            </select>
+        </div>
+
+        <div class="pregunta">
+            <p><span class="numero">3.</span> ¿Qué arcos has visto? (puedes marcar varios)</p>
+            <input type="checkbox" id="eastblue" name="arcos" value="eastblue">
+            <label for="eastblue">East Blue</label><br>
+            <input type="checkbox" id="alabasta" name="arcos" value="alabasta">
+            <label for="alabasta">Alabasta</label><br>
+            <input type="checkbox" id="skypiea" name="arcos" value="skypiea">
+            <label for="skypiea">Skypiea</label><br>
+            <input type="checkbox" id="marineford" name="arcos" value="marineford">
+            <label for="marineford">Marineford</label><br>
+            <input type="checkbox" id="wano" name="arcos" value="wano">
+            <label for="wano">Wano</label>
+        </div>
+
+        <div class="pregunta">
+            <p><span class="numero">4.</span> ¿Cuál es tu personaje favorito?</p>
+            <input type="text" id="favorito" name="favorito" class="caja">
+        </div>
+
+        <div class="pregunta">
+            <p><span class="numero">5.</span> ¿Cuál es tu arco favorito y por qué?</p>
+            <textarea id="arco" name="arco" rows="5" cols="40" class="caja"></textarea>
+        </div>
+
+        <p class="botones">
+            <input type="submit" value="Enviar" class="boton">
+            <input type="reset" value="Borrar" class="boton">
+        </p>
+
+    </form>
+</div>
+</body>
+</html>

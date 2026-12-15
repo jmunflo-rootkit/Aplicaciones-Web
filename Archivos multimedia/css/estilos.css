@@ -1,0 +1,92 @@
+body{
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #1a0000; /*Fondo oscuro como una sala de cine*/
+        color: #ffffff;
+}
+
+h1{
+        width: 600px;
+        font-size: 36px;
+        font-weight: bold;
+        text-align: center; /*Alineación del texto*/
+        color: #ffcc00;
+        border-top: 3px solid #b30000; /*Borde de arriba*/
+        border-bottom: 3px solid #b30000; /*Borde de abajo*/
+        margin: 20px auto; /*Arriba y abajo, auto a los lados*/
+        padding: 10px;
+}
+
+h2{
+        text-align: center;
+        color: #ffcc00;
+        margin: 0 0 5px 0;
+}
+
+.info{
+        text-align: center;
+        color: #cccccc;
+        margin-top: 0;
+}
+
+#sala{
+        width: 80%;
+        margin: 20px auto 20px auto; /*Me centra la capa div*/
+        padding: 20px;
+        background-color: #8b0000; /*Rojo de las cortinas del cine*/
+        border: 5px solid #ffcc00;
+        border-radius: 20px; /*Redondea las esquinas del cuadro*/
+        box-shadow: 5px 5px 15px #000000;
+}
+
+#pantalla{
+        height: 500px; /*Alto de la pantalla*/
+        background-color: #000000;
+        border: 3px solid #333333;
+        box-shadow: 0 0 25px #ffffff; /*Brillo blanco alrededor como si estuviera encendida*/
+}
+
+iframe{
+        width: 100%; /*El video ocupa toda la pantalla*/
+        height: 100%;
+        border: none; /*Quita el borde que trae el iframe*/
+        background-color: #000000;
+}
+
+#lista{
+        margin-top: 20px;
+        padding: 10px 15px;
+        background-color: #222222;
+        border-radius: 10px;
+        text-align: center;
+}
+
+h3{
+        color: #ffcc00;
+        margin: 5px 0 10px 0;
+}
+
+#lista ul{
+        list-style-type: none; /*Quita los puntos de la lista*/
+        margin: 0;
+        padding: 0;
+}
+
+#lista li{
+        display: inline; /*Pone los openings uno al lado del otro*/
+        margin: 0 5px;
+}
+
+#lista a{
+        display: inline-block;
+        padding: 8px 15px;
+        background-color: #333333;
+        color: #ffffff;
+        font-weight: bold;
+        text-decoration: none; /*Quita el subrayado del enlace*/
+        border: 1px solid #555555;
+        border-radius: 8px;
+}
+
+#lista a:hover{
+        background-color: #b30000; /*Cambia a rojo al pasar el raton*/
+}

@@ -1,0 +1,46 @@
+body{
+        margin: 0; /*Quita el hueco blanco de los bordes*/
+        background-color: #000000;
+        font-family: Arial, Helvetica, sans-serif;
+}
+
+video{
+        width: 100%; /*El video ocupa toda la pantalla del cine*/
+        height: 100vh; /*Todo el alto de la ventana*/
+        display: block; /*Quita el hueco de abajo que hacia salir la barra de scroll*/
+        background-color: #000000;
+}
+
+.flecha{
+        position: absolute; /*Coloca la flecha encima del video*/
+        top: 40%; /*Mas o menos a la mitad de alto*/
+        font-size: 40px;
+        color: #ffffff;
+        text-decoration: none; /*Quita el subrayado del enlace*/
+        background-color: #b30000;
+        padding: 10px 18px;
+        border-radius: 50%; /*La deja redonda*/
+        opacity: 0.6; /*Un poco transparente para que se vea el video*/
+}
+
+.flecha:hover{
+        opacity: 1; /*Al pasar el raton se ve del todo*/
+        background-color: #e8a33d;
+}
+
+.anterior{
+        left: 15px; /*Flecha de volver a la izquierda*/
+}
+
+.siguiente{
+        right: 15px; /*Flecha de pasar a la derecha*/
+}
+
+.numero{
+        position: absolute;
+        top: 5px;
+        left: 15px;
+        margin: 0;
+        color: #ffcc00;
+        font-weight: bold;
+}
